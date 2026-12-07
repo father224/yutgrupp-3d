@@ -1,0 +1,1143 @@
+{
+  "id": "01-L1-0485",
+  "name": "壁挂分体机 / Wall-mounted split air conditioner",
+  "mode": "original",
+  "revision": "cd4bb64c167299487bf6427aa30b67dfb29a35ec1457bd182484668b6964dfd3",
+  "version": "compact-v2+orientation-v1",
+  "sourceSha256": "3b0cf92244420e272a21803ec2fd0d67d0bfc4ad53ee982ed661fba475538187",
+  "sourceModule": null,
+  "sourceBytes": 3621422,
+  "bytes": 416917,
+  "entryBytes": 8048,
+  "defaultState": "on",
+  "states": [
+    "on",
+    "off"
+  ],
+  "stateBytes": {
+    "on": 366449,
+    "off": 299356
+  },
+  "verticesBefore": 25500,
+  "verticesAfter": 15924,
+  "indexedGeometries": 37,
+  "geometryBytesBefore": 793536,
+  "geometryBytesAfter": 596592,
+  "textureBytesBefore": 1835294,
+  "textureBytesAfter": 264536,
+  "exactTextures": 12,
+  "textureEncodings": [
+    {
+      "id": "6689cd8a277f1328a29728d1dd6ae5d777db103be268fc4aaefa69647149b607",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "4ea262ca03155193d316833fafe808f47023b054dccc937de86919b39bfbd71c",
+      "sourceBytes": 178605,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 1.1540677547454834,
+      "p99ChannelError": 3.0,
+      "bytes": 27224,
+      "mime": "image/webp",
+      "outputSha256": "c2b8bb4d0fd768425e0d0a056ae996acb71d42a41139b348833172d86b07283b"
+    },
+    {
+      "id": "b18dbc40b264265724b08bda6b893bacacdbb0833ed20842c5df22faf0be74d1",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "841c6ef1342871db307b8bbfc4d34b115560f011d36966a2ce8eb1f2b3636fbb",
+      "sourceBytes": 4169,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.04489355906844139,
+      "normalMeanDegrees": 0.0016576479119976284,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "42352025fb6a6c77b90e19e24988fc25016905c4ef12e5582c5420c0050a3a46",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "efcaab89396a57ccb71ff7acbea3779f749d696e971fb6582e43325c006089e8",
+      "sourceBytes": 174643,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 1.1087822914123535,
+      "p99ChannelError": 3.0,
+      "bytes": 22636,
+      "mime": "image/webp",
+      "outputSha256": "e2406840585f774729546183705e4b82c33adea0dc1187a8ae21cc97cf0a2c9b"
+    },
+    {
+      "id": "473fdfd0c15449db22787222ea9c828ecb9514a6d6add842cfa7b72a95ac40b7",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "ba1de802a44cdb014fc95edb4cc859dff1cf2d8d278bc189702fb0953fae8d4e",
+      "sourceBytes": 3938,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.042237505316734314,
+      "normalMeanDegrees": 0.0015136531033022038,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "7593378eec9958a9ffdc30d6dbf88e5294753e4049e2e82110b553d2f83d7403",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "e6f20ca8529d1cbfaeb2d007e4951ddc00a43f2cc9b6bf114addeca206cb323a",
+      "sourceBytes": 36167,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.6233100891113281,
+      "p99ChannelError": 2.0,
+      "bytes": 5890,
+      "mime": "image/webp",
+      "outputSha256": "74a0fdb6b5a4ac62bab8ad3dbbe2c6a05f31956dddd085214da19714c9611bf3"
+    },
+    {
+      "id": "969411688db6266e73ee6c727a3c0b7773bc962c4c6d81402581b4a6d41309f9",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "690021409c346cd9122c258b280b16aa40d9667cb173a48e577d316ecc93e467",
+      "sourceBytes": 1964,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1964,
+      "mime": "image/png",
+      "outputSha256": "690021409c346cd9122c258b280b16aa40d9667cb173a48e577d316ecc93e467"
+    },
+    {
+      "id": "612d4a3d5b4a6a76a3ba9661554a5f5dfc94d47b21f6cc7ce988ab10734fbfcd",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "2973ed407108ce004f2adae95bc818969782301f540b9b349c6bdb83eda01126",
+      "sourceBytes": 50109,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.665578305721283,
+      "p99ChannelError": 2.0,
+      "bytes": 4238,
+      "mime": "image/webp",
+      "outputSha256": "736c40bed1fec3da76ffd8e96481694ba85269b5623f6d5dfbaf155d709816e7"
+    },
+    {
+      "id": "d91282af59a13e4538ed15382d83456142c5db316ab550215e2089c7513a8f4b",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "bc1a5ad0e0ae243bdacd06e4672821f4baeaacce8f3ae9c57672e725bc32e953",
+      "sourceBytes": 2125,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.048212260007858276,
+      "normalMeanDegrees": 0.001933636590365495,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "ad0ebc576effcde30b7f986d53ea2f7ee0c2e29c3205dcbc91569eb9f939475b",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "ee0199fee9097cc9d0d0c732f6a5b7ff4e8c9f060ed22e3d986dd141e25b7751",
+      "sourceBytes": 50097,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.6655811667442322,
+      "p99ChannelError": 2.0,
+      "bytes": 4238,
+      "mime": "image/webp",
+      "outputSha256": "736c40bed1fec3da76ffd8e96481694ba85269b5623f6d5dfbaf155d709816e7"
+    },
+    {
+      "id": "767deeafd2b7650aface0c7c9fdfa454c4be038086facbed3181ad9ca68b722b",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "87ca27663cbe1a9ecf66a9e1a364e61b14fe38b9e1842ecd316605a16c69a485",
+      "sourceBytes": 2127,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.04826498404145241,
+      "normalMeanDegrees": 0.0019370650338714768,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "4a2c30cf4a05a7ff5644f08cf926ee7ee2f7b6e98993bb49fc25557285736c37",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "7267e98bce754ad64e712956f37fac98d8801cfa6dbafcb941a08da16120ffbd",
+      "sourceBytes": 50106,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.665580153465271,
+      "p99ChannelError": 2.0,
+      "bytes": 4238,
+      "mime": "image/webp",
+      "outputSha256": "736c40bed1fec3da76ffd8e96481694ba85269b5623f6d5dfbaf155d709816e7"
+    },
+    {
+      "id": "d350f2b0fc1d2f9c0b32fe9be3769fd96db4d977b763abc6df0789f300c72cc0",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "c0236c24eff4cc149c93322834d5cc29eed4e283cfc2911a780dc47f8a9990b6",
+      "sourceBytes": 50101,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.665580153465271,
+      "p99ChannelError": 2.0,
+      "bytes": 4238,
+      "mime": "image/webp",
+      "outputSha256": "736c40bed1fec3da76ffd8e96481694ba85269b5623f6d5dfbaf155d709816e7"
+    },
+    {
+      "id": "19c39293635feabff2a65d6581cca68bb84cf58c93f787bcb4fb8ead1b46faf4",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "69fb45a7227d545ea024f0880e380711178bf5068659b47a1bdba4398127892b",
+      "sourceBytes": 50102,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.665583074092865,
+      "p99ChannelError": 2.0,
+      "bytes": 4238,
+      "mime": "image/webp",
+      "outputSha256": "736c40bed1fec3da76ffd8e96481694ba85269b5623f6d5dfbaf155d709816e7"
+    },
+    {
+      "id": "eb7fc7976eeb45ecfa5c24be0c320733b0cfeecc6833bf2386b30e4ef288dd63",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "78b735f42f915db396d6bfc52dab07aea4dab25ded1f75d2cb7b1861f43e6446",
+      "sourceBytes": 30312,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.41810107231140137,
+      "p99ChannelError": 2.0,
+      "bytes": 4200,
+      "mime": "image/webp",
+      "outputSha256": "822f5af5628fdbba8a31803e8a96c4d9905377b7d8f14e0a76e5694f02069d95"
+    },
+    {
+      "id": "bc22ccc8bd5173ee315b1c905085670b406b16f0bfb1b7cb4f7ae222aff176ad",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "0a53f57171a30852303e0b7a0cc00de9172da554755df57bf8cc9ec1fd42f934",
+      "sourceBytes": 2037,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 2037,
+      "mime": "image/png",
+      "outputSha256": "0a53f57171a30852303e0b7a0cc00de9172da554755df57bf8cc9ec1fd42f934"
+    },
+    {
+      "id": "fd53539233e12299a90cddce033eaf4868a22f149b8484335f221615b0250fb6",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "8a87d0b10a0a1042b49227718f4d522ab5019d8de9f5110ec3dfbe8b62f3da61",
+      "sourceBytes": 159642,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 1.0817773342132568,
+      "p99ChannelError": 3.0,
+      "bytes": 21870,
+      "mime": "image/webp",
+      "outputSha256": "731de3ad310e2e2422dbc9c926daf3fe998949e9a11d99ac8ce23c3643de2f60"
+    },
+    {
+      "id": "b055400f057048990ecd59570a25f9910ad9c4b374525639b9b9e786c9d29b63",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "3fe96510ed8a3f2ea68bc60c4c5c427735252dbde32a7e02df7c4bafb3783457",
+      "sourceBytes": 4612,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.05094375088810921,
+      "normalMeanDegrees": 0.0021397475206867966,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 1.004831075668335,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "07199a6e5ba1e14615e283b731e138e8d97f0aab3d1a6d4fcfd8951816530ca4",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "0594fc9826018f55c107aaff76ae6fbad69f0ff91ac97274dc3f9f698e9df272",
+      "sourceBytes": 159345,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 1.083014965057373,
+      "p99ChannelError": 3.0,
+      "bytes": 21078,
+      "mime": "image/webp",
+      "outputSha256": "e802e6b2483ce265d2b1b810869d8cb17f5a0fc2827aa73cdfb84dca58d49f30"
+    },
+    {
+      "id": "b7cd8e4a100365ca62076970df851b9cba9b746d779d704adf83091f1f92358e",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "dfaa7330ef44b5a517af220d7bcaa98bd5634f8071cbd91a944701185d389d95",
+      "sourceBytes": 4679,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.050918783992528915,
+      "normalMeanDegrees": 0.0021843165864083858,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 1.004831075668335,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "b86cc2d0a1419ac108e2634fd7e85a2e39821a8d374131fe5997efe471642282",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "d254a6aa8e3d1cc6348e6d881c8f058b86e0fb036432587a95ab3dc2472d11c8",
+      "sourceBytes": 84388,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 0.7774009704589844,
+      "p99ChannelError": 2.0,
+      "bytes": 7784,
+      "mime": "image/webp",
+      "outputSha256": "c2fd1428c4b651f1bdd94f19821cd42bf0cedd1a050ce0a61aa3a7c72d667c96"
+    },
+    {
+      "id": "2d68d375481aa559a5365d0893cc614646e752f65b8572ddc38cd55c87907d21",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "8f2cdd67259c9c8467948f93b50159944200851763cb1f79710ae303964dfe18",
+      "sourceBytes": 2880,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.04964166134595871,
+      "normalMeanDegrees": 0.002084487249248923,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "2129e4ea04821ca49e8fa7c844e4c0c9371272a83a312bc96fd6299a08b57f38",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "1c69f4d8934df09f09752ae683162e97cee0d6044838bba275e0d61f9c2bcbee",
+      "sourceBytes": 32939,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.45857277512550354,
+      "p99ChannelError": 2.0,
+      "bytes": 5040,
+      "mime": "image/webp",
+      "outputSha256": "f63c08eba248a775bebfbc0afd2065ba52f4afd98753c310591d6a4abbb3bfdf"
+    },
+    {
+      "id": "a219ce9968262a725636f99c0b389697285b7fdb6b0f2d6ab52525bc299b75ee",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "636cdc11cfe4256e43e4ce6d3be2fa7ad218fbdc06a5d84d1a77632a748e5093",
+      "sourceBytes": 2017,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 2017,
+      "mime": "image/png",
+      "outputSha256": "636cdc11cfe4256e43e4ce6d3be2fa7ad218fbdc06a5d84d1a77632a748e5093"
+    },
+    {
+      "id": "8f0728f44e3e2d8e98179e4ceacc07be1dbde998003f874979018708c4ee442c",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "0573775693b6e77cdada0cbd03702f8372cc794bee6f6612b35b0a4a681b9370",
+      "sourceBytes": 34191,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.4353775084018707,
+      "p99ChannelError": 2.0,
+      "bytes": 4166,
+      "mime": "image/webp",
+      "outputSha256": "54b7ff9798ff0d8ccf963df59f125ad0b3bf14be63cc817163c79ca748e5f7e7"
+    },
+    {
+      "id": "d2236b80a5bdd2a3c1db8eaf633caf019b7a5bb828f18fdfbc329f7ace5b0ced",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "7f65f03ff54093c334b626fe17e55d9b441ee8b60d62442a472e971439ffd5bd",
+      "sourceBytes": 2104,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.01883525587618351,
+      "normalMeanDegrees": 0.0003205582365808368,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "c111cce36a708156e22698af07080a65b9e9d0aea7e8b99f36d8f096d4143ae6",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "454bd33df27c255adb68c9a538bf1a1b145b83d006ce8a6ac3609842b942191e",
+      "sourceBytes": 7922,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.19174806773662567,
+      "p99ChannelError": 1.0,
+      "bytes": 1662,
+      "mime": "image/webp",
+      "outputSha256": "45549922b3b9eb7eaa121dde6c19cda21ad29fb648472617cea08c167ef6f75b"
+    },
+    {
+      "id": "bbc2f386736fb05cc5f707e92275169a89db56ed94902332de9c3a7fdd62ed05",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "2ca335f925efaa5740c5542038a603a3408c8f6bd078b5c8762aad7f93a7c62e",
+      "sourceBytes": 1640,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1640,
+      "mime": "image/png",
+      "outputSha256": "2ca335f925efaa5740c5542038a603a3408c8f6bd078b5c8762aad7f93a7c62e"
+    },
+    {
+      "id": "ae5bb1c066932550fa0ed422d41ad82f663f73dda236a68886e209cf0b4ccfc6",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "f8e03a4986528a9bdd4aa25b84b2dbbffcda8ee74a1b8e1a25bbdc1f53c53696",
+      "sourceBytes": 18075,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 0.43693143129348755,
+      "p99ChannelError": 2.0,
+      "bytes": 2878,
+      "mime": "image/webp",
+      "outputSha256": "81bf5f9f23f4f5287e7ceb9ab524c0482125a4c1e3ae180bb7694fcf0f786ad8"
+    },
+    {
+      "id": "991ef47a0bb9708011a3e2a8fe4666d0a6f33ed02d0fe01803a7657a37340deb",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "c3b9d6ec052bc7acb47f0eb51d3fd4815332c1d70efd3e7d777f97ea916d0f15",
+      "sourceBytes": 1761,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1761,
+      "mime": "image/png",
+      "outputSha256": "c3b9d6ec052bc7acb47f0eb51d3fd4815332c1d70efd3e7d777f97ea916d0f15"
+    },
+    {
+      "id": "7f76027493da36f0a120af1d763178e57e85aa4d978366bd8148125d031707dc",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "bd73151f70b3d61181c4e6d1441fc656efbea636936cd406dd9fc621430de626",
+      "sourceBytes": 18072,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 0.43692997097969055,
+      "p99ChannelError": 2.0,
+      "bytes": 2878,
+      "mime": "image/webp",
+      "outputSha256": "81bf5f9f23f4f5287e7ceb9ab524c0482125a4c1e3ae180bb7694fcf0f786ad8"
+    },
+    {
+      "id": "bf230795d775d1114830f166eb853fe14673b947c226c00798550dd5ad9707f7",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "ea0d261154a49b880e7db147628fc1b0683f6e46e048132670ca63ceece215c7",
+      "sourceBytes": 1761,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1761,
+      "mime": "image/png",
+      "outputSha256": "ea0d261154a49b880e7db147628fc1b0683f6e46e048132670ca63ceece215c7"
+    },
+    {
+      "id": "ea121ed14e87419707618e1d7d379ba8faac934f1aaf9bc145a9c4b0d0f6dff2",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "5b95d5d86169389530b6349313b3c8e5b71328f33aacfd8bb86d62340af7ae66",
+      "sourceBytes": 33759,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 0.5481685996055603,
+      "p99ChannelError": 2.0,
+      "bytes": 6504,
+      "mime": "image/webp",
+      "outputSha256": "f7f03d9be02d04f279870b9e167ddc7547608a7e492d9fba1aa5a8bdb68b2797"
+    },
+    {
+      "id": "1ed9c7b75fdacee871462859acef3cccdd09cfda9d94c44d0b3194d0c4e61381",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "27e57e11493f02a799beb7717ce937ac0def3b0481d72bd85e380f00df100ae6",
+      "sourceBytes": 1898,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1898,
+      "mime": "image/png",
+      "outputSha256": "27e57e11493f02a799beb7717ce937ac0def3b0481d72bd85e380f00df100ae6"
+    },
+    {
+      "id": "9179c2587146b8734d4974e4c3c458ab6f45f6cacae766ef67e948e89dc18cdd",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "a2786dec6f0f05b7926b9f27d327da5802ba08a84964921d8c183091e28c071f",
+      "sourceBytes": 33763,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 0.5481743812561035,
+      "p99ChannelError": 2.0,
+      "bytes": 6504,
+      "mime": "image/webp",
+      "outputSha256": "f7f03d9be02d04f279870b9e167ddc7547608a7e492d9fba1aa5a8bdb68b2797"
+    },
+    {
+      "id": "b8e34d18a349f1fb3567ddb0e07fe572697e36b4b5afe753ac8a107c246ccf11",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "0883614dcfa3d66e08f8cce334b6849ddb0c9a10c64c87c379107c6fd0ceb509",
+      "sourceBytes": 33762,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 0.548173189163208,
+      "p99ChannelError": 2.0,
+      "bytes": 6504,
+      "mime": "image/webp",
+      "outputSha256": "f7f03d9be02d04f279870b9e167ddc7547608a7e492d9fba1aa5a8bdb68b2797"
+    },
+    {
+      "id": "2067cfae91ad3195ff4f5450fc67bc446a4dc35076f598479c91a78b0d350b59",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "06ed731fbad30ad997bd27dc5209f1d4c22fb36ca1d8c94543a38443167dcfb5",
+      "sourceBytes": 33753,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 0.5481685996055603,
+      "p99ChannelError": 2.0,
+      "bytes": 6504,
+      "mime": "image/webp",
+      "outputSha256": "f7f03d9be02d04f279870b9e167ddc7547608a7e492d9fba1aa5a8bdb68b2797"
+    },
+    {
+      "id": "55fb502b223aa9cadf20dcf2dff7bfc9a5a3f085954f796348e4d54a7fffef6d",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "0d5c519ddc3b2db3f5f6e997663daa99911c98e732fdcb1e918788981978edb4",
+      "sourceBytes": 58338,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.696029007434845,
+      "p99ChannelError": 2.0,
+      "bytes": 4008,
+      "mime": "image/webp",
+      "outputSha256": "ecc3d16877fcddbf4e1623c6aec49f0b0409b62d7709e3afafacf5de8b5dfe68"
+    },
+    {
+      "id": "ae5e4c8b8c0b59babb8a9972dea2c4f67b42afe379d4ec550f47827f15215b0d",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "b4323a1319ccafe8cbc0cf12c290fc819ab253103c48645379375dbac8f97dce",
+      "sourceBytes": 2473,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.0573766827583313,
+      "normalMeanDegrees": 0.0028947221353519126,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 1.2710317373275757,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "492f61406becc54cc82e51a167506c1f9941815d47b1133e016444f307cf638d",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "de2068f703d3eea867f1f19aeb230d110edb96860499ef28bd17e6060368439b",
+      "sourceBytes": 54764,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 8,
+      "rgbRMSE": 0.7869656085968018,
+      "p99ChannelError": 2.0,
+      "bytes": 5118,
+      "mime": "image/webp",
+      "outputSha256": "642913398a016b59233825cb13fe035785a6a90c798ab7667534535855ffa4ee"
+    },
+    {
+      "id": "ffd85562cbbe10887891cf46e0d54dd55463bcacbb2bed7dc0d139b7aa33aa1a",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "b5b9ebc0d7a422d8cf766f2ad9d53e01d75cfaf6e00efd47c8cf9d16819303b2",
+      "sourceBytes": 1989,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1989,
+      "mime": "image/png",
+      "outputSha256": "b5b9ebc0d7a422d8cf766f2ad9d53e01d75cfaf6e00efd47c8cf9d16819303b2"
+    },
+    {
+      "id": "4dc5948240075f94f107c3315e46d6d61530bba4466a88e654e9d4d9cdec17d0",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "76e9f8af4238d4bf31322e731db04f71ff4c3ff15f537c6ed4a0de7a0876b05e",
+      "sourceBytes": 18224,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 0.32124006748199463,
+      "p99ChannelError": 2.0,
+      "bytes": 3046,
+      "mime": "image/webp",
+      "outputSha256": "61096384a554bb5c38ff94bed871329ef848e53e77fcab13c95e7e4b6d8c9cc7"
+    },
+    {
+      "id": "a1cc409aff1684d0ceac4a3b8b198d310c66c82af979b338007c0c7427436d70",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "4b50ed2ef1334656b215c80f86f522ce6a22462624fb9b9178294c5b1be4b4ca",
+      "sourceBytes": 1721,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1721,
+      "mime": "image/png",
+      "outputSha256": "4b50ed2ef1334656b215c80f86f522ce6a22462624fb9b9178294c5b1be4b4ca"
+    },
+    {
+      "id": "03fc9de1d31667ead42726b6383f368a55b027d29643f3bbb79063013e11ab86",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "b3788137fa5f6797b49e8c0109ee1e1845087265ac6b990c953fdc373545803e",
+      "sourceBytes": 10141,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.22267909348011017,
+      "p99ChannelError": 1.0,
+      "bytes": 2078,
+      "mime": "image/webp",
+      "outputSha256": "1fa913258f439396139af3bd184dc07c5431fdd0c3b19f17518f1d5e52bf1ca0"
+    },
+    {
+      "id": "688b27e048c7043b512ef17ced2fc04df2e94c62f830dc14c0cf0880095f79c7",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "a1e116985164671bdb9c8ac2870f7610810a1002fabe41fd2213fd702aaef2e3",
+      "sourceBytes": 1547,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1547,
+      "mime": "image/png",
+      "outputSha256": "a1e116985164671bdb9c8ac2870f7610810a1002fabe41fd2213fd702aaef2e3"
+    },
+    {
+      "id": "3a84c74b583cd0eb16a44ffe0727b371c890dc5096b04981670f33f647113c1e",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "89f5e9d87e62ca349649c5c32d42d2ab6d4bf666a25801d30b7a727255793f50",
+      "sourceBytes": 236133,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 9,
+      "rgbRMSE": 1.360426902770996,
+      "p99ChannelError": 4.0,
+      "bytes": 40714,
+      "mime": "image/webp",
+      "outputSha256": "db0a0f12e2a350ece93ea6e0c2fd2fa285f798580297447e660966e8e6656ce0"
+    },
+    {
+      "id": "f193532065a32dee9362f00001dd6292b62d29bb37110fffb341e3e1076d05a3",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "79c6259f3c7b9f52a4315ccfdb66f5881dd2d0226016832f470995839c3ccec1",
+      "sourceBytes": 4810,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.05160095542669296,
+      "normalMeanDegrees": 0.0021633422793456702,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    },
+    {
+      "id": "3b00a3b1ad8e0b1e1c8ad0619e179b73942c85442bf9601824b2c961f2412eb0",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "5b56154fee79582bd2df3de2c6069d163ba54e4453706f0557030de64f9e329b",
+      "sourceBytes": 34894,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 0.47251230478286743,
+      "p99ChannelError": 2.0,
+      "bytes": 5312,
+      "mime": "image/webp",
+      "outputSha256": "aec283982848f5fa093bb7e0191cc0d9797c391ff41ebe4b215b09ff9d2ff0ec"
+    },
+    {
+      "id": "339416226e6df5140c84b89b9fdac9063a5a2addf913ca0414ba2d402559b79c",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "a741337f632a6db1d9888ab7e5a98513a94f2660b39ac47d6674a9c84d6fa6c6",
+      "sourceBytes": 2030,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 2030,
+      "mime": "image/png",
+      "outputSha256": "a741337f632a6db1d9888ab7e5a98513a94f2660b39ac47d6674a9c84d6fa6c6"
+    },
+    {
+      "id": "4c9222dff7c2ca53a5bc02e766fe11649ae7bf9bc19be715907002cdcdc5ceff",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "c15bc4b9437f4f705f7d6f64fae602540066084c2a0cbd3e0213dbea14fd6a6f",
+      "sourceBytes": 10140,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 6,
+      "rgbRMSE": 0.2226705253124237,
+      "p99ChannelError": 1.0,
+      "bytes": 2078,
+      "mime": "image/webp",
+      "outputSha256": "1fa913258f439396139af3bd184dc07c5431fdd0c3b19f17518f1d5e52bf1ca0"
+    },
+    {
+      "id": "c6d4e246f7871c28dcc8cf4db7108580e54f83fa1916b5cb0455ddd257991dbb",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "f4cb87455d464651b47a20e649787cba59786fcb32882725bc4f8717452a1351",
+      "sourceBytes": 1575,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "original",
+      "pixelsExact": true,
+      "alphaExact": true,
+      "maxChannelError": 0,
+      "rgbRMSE": 0,
+      "bytes": 1575,
+      "mime": "image/png",
+      "outputSha256": "f4cb87455d464651b47a20e649787cba59786fcb32882725bc4f8717452a1351"
+    },
+    {
+      "id": "7867ee4470e7b60ccfbeb27bc2c5ea3696444d7d3b7fe7e82d2f7b8384233076",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "918178083d9b8e36e1b600e993653920e347199c78d17e6d25e2b797fc1228c8",
+      "sourceBytes": 34895,
+      "uses": [
+        "map"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-q95",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 7,
+      "rgbRMSE": 0.4725136458873749,
+      "p99ChannelError": 2.0,
+      "bytes": 5312,
+      "mime": "image/webp",
+      "outputSha256": "aec283982848f5fa093bb7e0191cc0d9797c391ff41ebe4b215b09ff9d2ff0ec"
+    },
+    {
+      "id": "06e4d22f138fe25c45542130e07df45fef171402c245b206252e4317b016d88e",
+      "policy": "v2-bounded-1",
+      "sourceSha256": "76efb458a8fb05ba73c33ff44ba98a1b76cf1f3d126c6a759e4112b1a413230c",
+      "sourceBytes": 2055,
+      "uses": [
+        "normalMap"
+      ],
+      "width": 512,
+      "height": 512,
+      "encoding": "webp-bounded-numeric",
+      "pixelsExact": false,
+      "alphaExact": true,
+      "maxChannelError": 2,
+      "rgbRMSE": 0.01691455952823162,
+      "normalMeanDegrees": 0.00025198970342898974,
+      "normalP99Degrees": 0.0,
+      "normalMaxDegrees": 0.8987458944320679,
+      "bytes": 38,
+      "mime": "image/webp",
+      "outputSha256": "63663b3405ee4c0df6cafe89f522f6edf7bb8386f9dce3faa8f104d872b02149"
+    }
+  ],
+  "qualification": "original",
+  "geometryReconstructionExact": true,
+  "allStatesPreserved": true,
+  "allMaterialsPreserved": true,
+  "files": {
+    "README.md": {
+      "bytes": 3527,
+      "sha256": "e3a81bf4ae73c80ed4a74515ceb6c81b0ae6c5be47f139ccaa0d37f8b82f1757"
+    },
+    "THREE-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    "asset.mjs": {
+      "bytes": 8048,
+      "sha256": "16f7ccb78c7386382b0a49031e38c285f5185f9da365c9073233565a7d170e61"
+    },
+    "data.json.gz": {
+      "bytes": 17500,
+      "sha256": "25605ba484019602d4a8e1c1ff261e3fb15f4782ea7224908b714b21e4fb38a5"
+    },
+    "loader.mjs": {
+      "bytes": 3198,
+      "sha256": "c4394edfa2f78b47f55304d7126f1e16fd13667107fa2475cfd08c1b300fc42d"
+    },
+    "pack-1.bin.gz": {
+      "bytes": 73970,
+      "sha256": "f104d80b6f219eda2d2f56987a492b25096ecf05a136dd316397dabf78a55e7b"
+    },
+    "pack-2.bin.gz": {
+      "bytes": 6877,
+      "sha256": "362344a8b2f8fdaa574b693ec270188aa09dcb02aa283df90a2228f55ba33e32"
+    },
+    "pack-3.bin.gz": {
+      "bytes": 263814,
+      "sha256": "307db58e260135ccf53990046b41b02760217c8799589864034af3273328f19e"
+    },
+    "orientation.json": {
+      "bytes": 1167,
+      "sha256": "bc5afeea4117b62e79b0973a0b4e9d51cb0c97ae71c23efe0396d1e86b4f0de8"
+    },
+    "orientation.mjs": {
+      "bytes": 934,
+      "sha256": "b3f68280e4a8f4a9fb7daccbf3a1adb36db011618dc02e2702dd3eba69208199"
+    }
+  },
+  "relativeDirectory": "01-L1-0485/compact-v2-3b0cf9224442",
+  "elapsedSeconds": 2.82,
+  "payloadBytes": 376022,
+  "orientationRevision": "2026-10-13",
+  "orientationStatus": "source_declared",
+  "predecessor": {
+    "batch": "2026-10-12",
+    "zipSha256": "bc36bef53dc3820e5479c97d44813684f69a5b36af8dadf8888b7587796e0247",
+    "receiptSha256": "d516f0dbd46c370f99722dd138e6a4d48eb81878275c6e40d1e2d4cec3fd6cb0"
+  },
+  "publicDistributionCleanup": {
+    "version": "public-package-privacy-20261026-v1",
+    "internalPathsOmitted": true,
+    "rightsNoticesPreserved": true,
+    "originalBuildMetricsRetained": true
+  }
+}

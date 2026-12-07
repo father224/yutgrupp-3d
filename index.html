@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eef1f1">
+<link rel="icon" href="data:,">
+<title>Внутренний блок кондиционера — интерактивная разборка</title>
+<style>
+  :root {
+    --bg:#0a0d10; --fg:#edf1f2; --kick:#8b9ba2; --sub:#9caab0;
+    --panel:rgba(14,19,22,.88); --line:#2b363b; --muted:#829198;
+    --button:#e9eeee; --button-fg:#11171a; --accent:#79d4d0;
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; width:100%; height:100%; overflow:clip; background:var(--bg); }
+  body { color:var(--fg); font-family:"Helvetica Neue",Arial,sans-serif; }
+  body.light { --bg:#eef1f1; --fg:#172125; --kick:#5b6a70; --sub:#48595f;
+    --panel:rgba(246,248,248,.91); --line:#c5d0d2; --muted:#586b71;
+    --button:#192327; --button-fg:#f1f5f5; --accent:#187d7a; }
+  canvas.scene { display:block; width:100%; height:100%; outline:none; }
+  button,input,summary { font:inherit; }
+  button,summary,input[type="range"],input[type="checkbox"] { cursor:pointer; }
+  button:focus-visible,summary:focus-visible,input:focus-visible,canvas:focus-visible {
+    outline:2px solid var(--accent); outline-offset:3px;
+  }
+  #title { position:fixed; z-index:3; left:28px; top:24px; pointer-events:none; }
+  #title .kicker { font-size:10px; letter-spacing:.25em; color:var(--kick); text-transform:uppercase; }
+  #title h1 { margin:7px 0 7px; max-width:490px; font-family:Georgia,"Times New Roman",serif;
+    font-weight:500; font-size:34px; line-height:1.06; letter-spacing:.005em; }
+  #title .sub { font-size:11px; color:var(--sub); letter-spacing:.055em; }
+  #title .rule { width:210px; border-top:1px solid var(--fg); margin-top:12px; opacity:.72; }
+  #spec { position:fixed; z-index:3; right:28px; top:26px; text-align:right; pointer-events:none; }
+  #spec .brand { font-size:10px; letter-spacing:.22em; text-transform:uppercase; }
+  #spec .lines { margin-top:7px; font-size:10px; line-height:1.75; color:var(--sub); letter-spacing:.065em; }
+  #ui { position:fixed; z-index:5; left:28px; bottom:24px; width:330px; padding:14px 16px 13px;
+    color:var(--fg); font-size:12px; background:var(--panel); border:1px solid var(--line);
+    border-radius:5px; backdrop-filter:blur(12px); }
+  .control { display:grid; grid-template-columns:112px 1fr 31px; gap:9px; align-items:center; min-height:34px; }
+  .control output { color:var(--sub); font:10px ui-monospace,SFMono-Regular,monospace; text-align:right; }
+  input[type="range"] { width:100%; accent-color:var(--accent); }
+  .checks { display:flex; flex-wrap:wrap; gap:5px 18px; padding:6px 0 3px; }
+  .checks label { display:flex; align-items:center; min-height:28px; gap:7px; }
+  input[type="checkbox"] { accent-color:var(--accent); width:15px; height:15px; }
+  .buttons { display:flex; flex-wrap:wrap; gap:7px; margin-top:8px; }
+  button { min-height:32px; border:1px solid var(--line); border-radius:3px; padding:6px 11px;
+    background:transparent; color:var(--fg); font-size:11px; letter-spacing:.035em;
+    transition:background-color .18s,color .18s,border-color .18s,transform .18s; }
+  button:hover { border-color:var(--accent); }
+  button:active { transform:scale(.97); }
+  button.primary { background:var(--button); color:var(--button-fg); border-color:var(--button); }
+  #partsToggle { position:fixed; z-index:6; right:28px; top:145px; }
+  #parts { position:fixed; z-index:5; right:28px; top:190px; width:230px; padding:11px;
+    background:var(--panel); border:1px solid var(--line); border-radius:5px; backdrop-filter:blur(12px); }
+  #parts .caption { padding:2px 7px 8px; color:var(--muted); font-size:9px; letter-spacing:.17em; text-transform:uppercase; }
+  #partList { display:grid; gap:3px; }
+  #partList button { display:flex; align-items:center; gap:9px; width:100%; text-align:left; border-color:transparent;
+    color:var(--sub); padding-left:8px; }
+  #partList button::before { content:""; width:5px; height:5px; flex:0 0 5px; border:1px solid currentColor; border-radius:50%; }
+  #partList button:hover { color:var(--fg); background:rgba(120,190,190,.07); }
+  #partList button.active { color:var(--accent); border-color:var(--line); background:rgba(120,190,190,.09); }
+  #info { position:fixed; z-index:5; right:28px; bottom:55px; width:290px; padding:15px 38px 15px 16px;
+    background:var(--panel); border:1px solid var(--line); border-radius:5px; backdrop-filter:blur(12px); }
+  #info[hidden] { display:none; }
+  #info h2 { margin:0 0 7px; font:500 19px/1.2 Georgia,serif; }
+  #info p { margin:0; color:var(--sub); font-size:12px; line-height:1.55; }
+  #closeInfo { position:absolute; right:7px; top:7px; width:28px; min-height:28px; padding:0; border:0; font-size:18px; }
+  #labels { position:fixed; inset:0; z-index:2; pointer-events:none; overflow:hidden; }
+  #leaderSvg { position:absolute; inset:0; width:100%; height:100%; }
+  #leaderSvg line { stroke:var(--muted); stroke-width:1; opacity:.6; }
+  .part-label { position:absolute; width:174px; transform:translate(-50%,-50%); text-align:center;
+    color:var(--fg); font-size:11px; line-height:1.25; letter-spacing:.02em; text-shadow:0 1px 5px var(--bg); }
+  .part-label::after { content:""; display:block; width:38px; margin:6px auto 0; border-top:1px solid currentColor; opacity:.65; }
+  .part-label.active { color:var(--accent); }
+  #cc { position:fixed; z-index:3; right:28px; bottom:20px; max-width:470px; color:var(--muted);
+    font-size:9px; letter-spacing:.035em; text-align:right; pointer-events:none; line-height:1.55; }
+  #hud { position:fixed; z-index:3; left:50%; bottom:16px; transform:translateX(-50%); color:var(--muted);
+    font:9px ui-monospace,SFMono-Regular,monospace; pointer-events:none; white-space:nowrap; }
+  #loading { position:fixed; inset:0; z-index:10; display:grid; place-content:center; justify-items:center;
+    gap:22px; background:var(--bg); color:var(--sub); transition:opacity .25s; }
+  #loading.done { opacity:0; pointer-events:none; }
+  .loading-unit { width:180px; height:58px; border:1px solid var(--muted); border-radius:12px; position:relative; }
+  .loading-unit::before { content:""; position:absolute; left:12px; right:12px; bottom:10px; height:8px;
+    border:1px solid var(--muted); border-top:0; transform:skewX(-18deg); }
+  .loading-unit::after { content:""; position:absolute; right:17px; top:17px; width:6px; height:6px;
+    border-radius:50%; background:var(--accent); box-shadow:0 0 14px var(--accent); }
+  #loading span { font-size:10px; letter-spacing:.2em; }
+  #err { position:fixed; z-index:12; left:50%; top:45%; transform:translate(-50%,-50%); color:#ffaaaa;
+    background:rgba(35,13,16,.94); padding:16px 20px; border:1px solid #74404a; border-radius:6px;
+    display:none; white-space:pre-wrap; max-width:min(560px,85vw); font-size:13px; line-height:1.5; }
+  @media (max-width:900px) {
+    #parts { width:205px; }
+    .part-label { width:142px; font-size:10px; }
+    #spec .lines { display:none; }
+  }
+  @media (max-width:640px) {
+    #title { left:16px; top:16px; }
+    #title h1 { font-size:25px; max-width:310px; }
+    #title .kicker { font-size:8px; }
+    #title .sub { font-size:9px; max-width:290px; }
+    #title .rule { width:150px; margin-top:8px; }
+    #spec { display:none; }
+    #ui { left:12px; right:12px; bottom:12px; width:auto; padding:9px 12px; }
+    .control { grid-template-columns:100px 1fr 29px; min-height:40px; }
+    .checks { gap:2px 14px; }
+    .checks label { min-height:40px; }
+    .buttons { margin-top:4px; }
+    .buttons button { min-height:44px; }
+    #partsToggle { right:14px; top:16px; min-height:44px; }
+    #parts { right:12px; top:65px; width:min(280px,calc(100vw - 24px)); max-height:48vh; overflow:auto; }
+    #partList button { min-height:44px; }
+    #info { right:12px; left:12px; bottom:225px; width:auto; }
+    #cc { display:none; }
+    #hud { display:none; }
+    .part-label,#leaderSvg { display:none; }
+  }
+  @media (max-height:500px) and (min-width:480px) {
+    #title { left:14px; top:12px; }
+    #title h1 { margin:0; max-width:360px; font-size:20px; line-height:1.05; }
+    #title .kicker,#title .sub,#title .rule,#spec { display:none; }
+    #ui { left:12px; right:12px; bottom:10px; width:auto; padding:6px 10px;
+      display:grid; grid-template-columns:minmax(130px,1fr) minmax(130px,1fr) auto; gap:3px 12px; align-items:center; font-size:10px; }
+    .control { grid-template-columns:62px minmax(45px,1fr) 27px; gap:5px; min-height:27px; }
+    .checks { grid-column:1/3; flex-wrap:nowrap; gap:12px; padding:0; }
+    .checks label { min-height:25px; gap:5px; white-space:nowrap; }
+    .buttons { grid-column:3; grid-row:1/3; margin:0; display:grid; grid-template-columns:repeat(2,auto); gap:4px; }
+    .buttons button { min-height:28px; padding:3px 7px; font-size:9px; }
+    #partsToggle { right:12px; top:12px; min-height:32px; }
+    #parts { right:12px; top:52px; width:240px; max-height:calc(100vh - 125px); overflow:auto; }
+    #partList button { min-height:30px; }
+    #info { left:auto; right:12px; bottom:91px; width:280px; }
+    #cc,#hud { display:none; }
+  }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+</style>
+  <script type="module" crossorigin src="./assets/index-Bdbmm2cW.js"></script>
+</head>
+<body class="light">
+<div id="title">
+  <div class="kicker">Инженерная разборка · Split system</div>
+  <h1>Внутренний блок<br>кондиционера</h1>
+  <div class="sub">9 узлов · тангенциальный вентилятор · медь / алюминий / ABS</div>
+  <div class="rule"></div>
+</div>
+<div id="spec">
+  <div class="brand">Aeron · Service Atlas</div>
+  <div class="lines">НАСТЕННЫЙ БЛОК · УСЛОВНАЯ 09-МОДЕЛЬ<br>ТЕПЛООБМЕННИК · ФИЛЬТРАЦИЯ · ДРЕНАЖ<br>ВРАЩЕНИЕ: МЫШЬ / КАСАНИЕ · МАСШТАБ: CTRL + КОЛЕСО<br>КЛАВИШИ: B — ФОН · R — ВИД</div>
+</div>
+<div id="labels" aria-hidden="true"><svg id="leaderSvg"></svg></div>
+<div id="ui" aria-label="Управление 3D-моделью">
+  <label class="control">Разнесение <input id="explode" type="range" min="0" max="1" step="0.001" value="0"><output id="explodeValue">0%</output></label>
+  <label class="control">Жалюзи <input id="louver" type="range" min="0" max="1" step="0.001" value="0.55"><output id="louverValue">55%</output></label>
+  <div class="checks">
+    <label><input id="auto" type="checkbox" checked> Автоцикл</label>
+    <label><input id="airflow" type="checkbox" checked> Поток воздуха</label>
+  </div>
+  <div class="buttons">
+    <button id="spin" class="primary" type="button">Пауза вращения</button>
+    <button id="reset" type="button" title="Исходный ракурс (R)">Сбросить вид</button>
+    <button id="themebtn" type="button" title="Светлый/тёмный фон (B)">Тёмный фон</button>
+  </div>
+</div>
+<button id="partsToggle" type="button" aria-expanded="true" aria-controls="parts">Узлы · 9</button>
+<aside id="parts" aria-label="Состав внутреннего блока">
+  <div class="caption">Выберите компонент</div>
+  <div id="partList"></div>
+</aside>
+<aside id="info" hidden aria-live="polite">
+  <button id="closeInfo" type="button" aria-label="Закрыть описание">×</button>
+  <h2 id="infoTitle"></h2><p id="infoText"></p>
+</aside>
+<div id="cc">Корпус: Kimi Design Asset 01-L1-0485 · внутренние узлы: параметрическая модель<br>Схема учебная: компоновка обобщена и не заменяет сервисную документацию</div>
+<div id="hud"></div>
+<div id="loading"><div class="loading-unit"></div><span>СБОРКА ИНЖЕНЕРНОЙ МОДЕЛИ…</span></div>
+<div id="err" role="alert"></div>
+</body>
+</html>
